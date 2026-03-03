@@ -1,0 +1,25 @@
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://10.100.104.24:8080/realms/oauth2-app
+          jwk-set-uri: http://10.100.104.24:8080/realms/oauth2-app/protocol/openid-connect/certs
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/demo
+    username: yilee
+    password: DHD@ngh222
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        show_sql: true
+
+server:
+  port: 8081
+  address: 10.117.9.40
