@@ -1,10 +1,16 @@
 spring:
+  data:
+    redis:
+      host: 10.100.104.24
+      port: 6400
+      password: DHD@ngh222
+
   security:
     oauth2:
       resourceserver:
         jwt:
-          issuer-uri: http://10.100.104.24:8080/realms/oauth2-app
-          jwk-set-uri: http://10.100.104.24:8080/realms/oauth2-app/protocol/openid-connect/certs
+          issuer-uri: http://10.100.104.24:8080/realms/donghee
+          jwk-set-uri: http://10.100.104.24:8080/realms/donghee/protocol/openid-connect/certs
 
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
